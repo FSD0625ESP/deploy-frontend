@@ -8,7 +8,7 @@ function App() {
 
   return (
     <>
-     {import.meta.env.VITE_TEST}
+     Esta es mi variable de entorno: {import.meta.env.VITE_TEST}
     </>
   )
 }
